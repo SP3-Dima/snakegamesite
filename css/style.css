@@ -1,0 +1,79 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f5;
+  color: #222;
+  margin: 0;
+  padding: 20px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.page {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 4px;
+  padding: 20px 25px;
+}
+
+a { color: #06c; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+input, button {
+  font-family: inherit;
+  font-size: 14px;
+  padding: 5px 10px;
+  margin: 3px 0;
+  border: 1px solid #bbb;
+  border-radius: 3px;
+  background: #fff;
+}
+button {
+  background: #4a90e2;
+  color: #fff;
+  border-color: #3a7bc8;
+  cursor: pointer;
+}
+button:hover { background: #3a7bc8; }
+
+h1 { font-size: 22px; margin: 0 0 15px; color: #333; }
+h2 { font-size: 17px; margin: 20px 0 10px; color: #444; }
+
+table { border-collapse: collapse; margin-top: 10px; width: 100%; }
+td, th {
+  border: 1px solid #d0d7de;
+  padding: 6px 10px;
+  text-align: left;
+}
+th { background: #f5f7fa; font-weight: bold; }
+tr:nth-child(even) td { background: #fafbfc; }
+
+canvas {
+  border: 1px solid #333;
+  background: #fff;
+  display: block;
+  margin: 10px 0;
+}
+
+.nav {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #d0d7de;
+  font-size: 13px;
+  color: #666;
+}
+
+.game-card {
+  background: #f9fbfd;
+  border: 1px solid #d0d7de;
+  border-radius: 4px;
+  padding: 15px 18px;
+  margin-top: 10px;
+  transition: border-color 0.15s;
+}
+.game-card:hover { border-color: #4a90e2; }
+.game-card h2 { margin: 0 0 5px; }
+.game-card p { margin: 0; color: #666; font-size: 13px; }
+
+.err { color: #c00; }
